@@ -1,0 +1,86 @@
+/* Завдання 005-0 */
+
+.rectangular_block {
+    width: 400px;
+    background-color: rgb(211, 211, 211);
+    padding: 20px;
+    margin: 100px auto 0;
+    box-sizing: border-box;
+}
+
+
+/* Завдання 005-1 */
+
+.first_menu ul {
+    background-color: blue;
+    padding-left: 0;
+}
+
+.first_menu li {
+    display: inline-block;
+    color: #fff;
+    padding: 10px;
+    border-right: 2px solid #000;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+
+/* Завдання 005-2 */
+
+.wrapper_block_right {
+    border: 5px solid #000;
+    padding: 20px;
+}
+
+.block_right {
+    width: 400px;
+    background-color: rgb(211, 211, 211);
+    padding: 10px;
+    margin-left: auto;
+}
+
+.block_right h1 {
+    margin: 0;
+}
+
+
+/* Завдання 005-3 */
+
+.social_media_panel {
+    background-color: gold;
+    padding: 40px;
+}
+
+.social_media_panel ul {
+    background-color: gold;
+    margin: 0;
+}
+
+.social_media_panel li {
+    padding: 0;
+    border: 1px solid #000;
+    margin-right: 40px;
+    display: inline-block;
+}
+
+.social_media_panel a {
+    padding: 10px;
+    display: inline-block;
+}
+
+.facebook {
+    background-color: rgb(0, 0, 254);
+}
+
+.instagram {
+    background-color: rgb(255, 192, 203);
+}
+
+.twitter {
+    background-color: rgb(1, 255, 255);
+}
+
+.youtube {
+    background-color: rgb(254, 0, 0);
+}
