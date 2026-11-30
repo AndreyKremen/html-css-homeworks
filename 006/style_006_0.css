@@ -1,0 +1,31 @@
+*,
+*::before,
+*::after {
+    margin: 0 auto;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: gray;
+}
+
+.container {
+    width: 800px;
+    background-color: rgb(124, 255, 194);
+    padding: 20px;
+}
+
+.container p {
+    padding-top: 20px;
+}
+
+.container a {
+    text-decoration: none;
+    cursor: pointer;
+    background-color: blue;
+    color: rgb(255, 255, 255);
+    border-radius: 10px;
+    padding: 0 5px;
+}

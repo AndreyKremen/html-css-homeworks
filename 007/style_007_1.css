@@ -1,0 +1,16 @@
+/* <!-- Це 1-ша задача 7-й теми --> */
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.container {
+    max-width: 1200px;
+    display: flex;
+    /* justify-content: space-between; */
+    align-items: center;
+    gap: 10%;
+    background-color: rgb(199, 195, 195);
+    padding: 80px 5%;
+    margin: auto;
+}
