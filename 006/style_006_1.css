@@ -1,0 +1,74 @@
+*,
+*::before,
+*::after {
+    margin: 0 auto;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Times New Roman", Times, serif;
+}
+
+.container {
+    width: 1200px;
+}
+
+.container h1 {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(234, 231, 231);
+    text-align: center;
+    padding: 1em;
+}
+
+.block_text_italics h2 {
+    text-decoration: underline 1px;
+    margin-top: 30px;
+}
+
+.button {
+    width: 100px;
+    background-color: rgb(234, 231, 231);
+    padding: 1em 0;
+    text-align: center;
+    margin-bottom: 10px;
+    margin-left: 0;
+    cursor: pointer;
+}
+
+.block_text_italics p {
+    font-size: 30px;
+    font-style: italic;
+    background-color: rgb(142, 242, 142);
+    margin: 30px 0;
+}
+
+.block_text_bold h2 {
+    text-decoration: underline 1px;
+    margin-top: 30px;
+    word-spacing: 20px;
+}
+
+.block_text_bold p {
+    font-size: 30px;
+    font-weight: bold;
+    background-color: aqua;
+    margin: 30px 0;
+}
+
+.block_text_right h2 {
+    text-decoration: underline 1px;
+    margin-top: 30px;
+    letter-spacing: 10px;
+}
+
+.block_text_right p {
+    font-size: 20px;
+    background-color: rgb(241, 195, 231);
+    text-indent: 60px;
+    margin: 30px 0;
+}
+
+.block_text_right .button {
+    text-align: right;
+}
