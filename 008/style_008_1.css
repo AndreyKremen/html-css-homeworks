@@ -1,0 +1,16 @@
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.list li {
+    list-style: none;
+    border: 1px solid grey;
+    border-radius: 20px;
+    padding: 15px 25px;
+    margin-bottom: 5px;
+}
+
+.list li:nth-child(even) {
+    background-color: rgb(198, 183, 183);
+}
