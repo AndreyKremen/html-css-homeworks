@@ -1,0 +1,27 @@
+/* <!-- Лекція 8 завдання 2 --> */
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.contacts_wrapper {
+    display: flex;
+    justify-content: center;
+}
+
+.contacts_wrapper li {
+    font-size: 30px;
+    list-style: none;
+    cursor: pointer;
+    padding: 15px 25px;
+    border-left: 2px solid rgb(170, 157, 157);
+}
+
+.contacts_wrapper li:first-child {
+    border: none;
+}
+
+.contacts_wrapper li:hover {
+    color: red;
+}
