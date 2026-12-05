@@ -1,17 +1,11 @@
-*,
-*::before,
-*::after {
-    margin: 0 auto;
-    padding: 0;
-    box-sizing: border-box;
-}
-
 body {
     font-family: Arial, Helvetica, sans-serif;
+    box-sizing: border-box;
 }
 
 .container {
     width: 1600px;
+    margin: 0 auto;
 }
 
 
@@ -53,13 +47,15 @@ body {
     background-color: rgb(254, 166, 0);
     color: #fffefe;
     padding: 20px;
+    border: none;
     border-radius: 30px;
     cursor: pointer;
 }
 
-.button_wrapper a {
+a {
     text-decoration: none;
     color: inherit;
+    display: inline-block;
 }
 
 
@@ -74,8 +70,6 @@ body {
 .banner {
     text-align: center;
     padding: 160px 0;
-    /* тимчасовий border для визначення розмірів блоку  */
-    /* border: 0.5px dashed #000; */
 }
 
 .banner_title {
