@@ -1,13 +1,10 @@
-*,
-*::before,
-*::after {
-    margin: 0 auto;
-    padding: 0;
+body {
     box-sizing: border-box;
 }
 
 .container {
     width: 1200px;
+    margin: 0 auto;
 }
 
 .block_advertisement {
@@ -19,6 +16,7 @@
 }
 
 .block_advertisement span {
+    font-size: 24px;
     font-weight: 600;
 }
 
