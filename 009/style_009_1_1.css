@@ -1,0 +1,39 @@
+/* <!-- Лекція 9, задача 1 фіксуванні фонового зображення (перший варіант) --> */
+
+body {
+    background-image: url(images/HTML5.png);
+    background-repeat: no-repeat;
+    background-size: 20vw auto;
+    background-position: top right;
+    background-attachment: fixed;
+}
+
+header {
+    height: 50px;
+    background-color: rgb(207, 197, 197);
+    font-size: 30px;
+    font-weight: 800;
+    color: #fff;
+    text-align: center;
+    border: 2px solid #000;
+}
+
+.container {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.text {
+    width: 75%;
+    border: 2px solid #000;
+    padding: 30px;
+}
+
+footer {
+    height: 30px;
+    background-color: rgb(41, 39, 39);
+    font-size: 30px;
+    font-weight: 800;
+    color: #fff;
+    text-align: center;
+}

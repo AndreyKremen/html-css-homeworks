@@ -3,6 +3,7 @@
 .container {
     max-width: 1200px;
     margin: 0 auto;
+    font-size: 30px;
 }
 
 .contacts_wrapper {
@@ -11,17 +12,22 @@
 }
 
 .contacts_wrapper li {
-    font-size: 30px;
     list-style: none;
     cursor: pointer;
-    padding: 15px 25px;
     border-left: 2px solid rgb(170, 157, 157);
+}
+
+.contacts_wrapper li a {
+    display: inline-block;
+    text-decoration: none;
+    color: #000;
+    padding: 15px 25px;
 }
 
 .contacts_wrapper li:first-child {
     border: none;
 }
 
-.contacts_wrapper li:hover {
+.contacts_wrapper li a:hover {
     color: red;
 }

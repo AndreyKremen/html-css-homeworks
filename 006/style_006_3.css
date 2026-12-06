@@ -1,0 +1,102 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    box-sizing: border-box;
+}
+
+.container {
+    width: 1600px;
+    margin: 0 auto;
+}
+
+
+/* Start header */
+
+
+/* З flex буде гарніше та простіше */
+
+
+/* але ще не вивчали, а поки буде "костиль" */
+
+.block {
+    background-color: gray;
+    padding: 15px 5%;
+    text-align: center;
+}
+
+.block img {
+    vertical-align: middle;
+    margin-right: 5px;
+    cursor: pointer;
+}
+
+.block p {
+    display: inline-block;
+    color: #fffefe;
+    vertical-align: middle;
+    margin-right: 30px;
+    cursor: pointer;
+}
+
+.block img .logo {
+    margin-right: 41%;
+}
+
+.button_wrapper {
+    display: inline-block;
+    vertical-align: middle;
+    background-color: rgb(254, 166, 0);
+    color: #fffefe;
+    padding: 20px;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+    display: inline-block;
+}
+
+
+/* End header */
+
+
+/* Start main */
+
+
+/* Start banner    */
+
+.banner {
+    text-align: center;
+    padding: 160px 0;
+}
+
+.banner_title {
+    font-size: 40px;
+    font-weight: 800;
+    color: rgb(254, 166, 0);
+}
+
+.banner_text {
+    font-size: 25px;
+    margin-top: 20px;
+}
+
+.banner_button {
+    margin-top: 50px;
+}
+
+.button_width {
+    width: 220px;
+}
+
+.left {
+    margin-right: 30px;
+}
+
+
+/* End banner  */
+
+
+/* End main  */

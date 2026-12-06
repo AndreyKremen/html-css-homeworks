@@ -12,6 +12,15 @@
     font-family: Arial, Helvetica, sans-serif;
 }
 
+.table_scrolling {
+    overflow-x: auto;
+}
+
+table {
+    border-collapse: collapse;
+    white-space: nowrap;
+}
+
 
 /* <!-- Таблиця один --> */
 
