@@ -10,25 +10,30 @@
     margin: 0 auto;
 }
 
-.nav_social {
+.social_media_menu {
     display: flex;
     justify-content: center;
-    gap: 50px;
+    padding-left: 0;
+    gap: 35px;
 }
 
-ul,
-li {
+.social_media_menu li {
     list-style: none;
 }
 
 .icon_socil {
     width: 40px;
     height: 40px;
+    background-color: #fff;
+    border-radius: 50%;
+}
+
+.icon_socil a {
     display: flex;
     justify-content: center;
     align-items: center;
-    background-color: #fff;
-    border-radius: 50%;
+    width: 100%;
+    height: 100%;
 }
 
 a img {
