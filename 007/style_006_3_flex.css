@@ -31,15 +31,12 @@ body {
     display: flex;
     align-items: center;
     gap: 5px;
-}
-
-.block_wrapper img {
+    text-decoration: none;
     cursor: pointer;
 }
 
 .block_right p {
     color: #fffefe;
-    cursor: pointer;
 }
 
 .button_wrapper {
@@ -50,9 +47,13 @@ body {
     cursor: pointer;
 }
 
-.button_wrapper a {
-    text-decoration: none;
-    color: inherit;
+.button_wrapper button {
+    border: none;
+    background-color: rgb(254, 166, 0);
+    /* text-decoration: none; */
+    color: #fffefe;
+    font-size: 18px;
+    cursor: pointer;
 }
 
 
@@ -91,8 +92,9 @@ body {
 }
 
 .button_width {
-    flex: 0 1 215px;
-    max-width: 215px;
+    flex: 1;
+    /* flex: 0 1 215px; */
+    max-width: 250px;
     box-sizing: border-box;
 }
 
