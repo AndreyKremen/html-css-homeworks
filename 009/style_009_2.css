@@ -1,0 +1,55 @@
+/* Лекція 9 завдання 2 */
+
+body {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 500;
+    font-size: 60px;
+    color: #000;
+}
+
+
+/* Додаємо зображення */
+
+div {
+    position: relative;
+    width: 600px;
+    height: 430px;
+    border: 3px solid grey;
+    border-radius: 50px;
+    background-size: 200px 200px;
+    background-repeat: no-repeat;
+    background-position-x: center;
+    background-position-y: 20px;
+}
+
+div:first-of-type {
+    background-image: url(images/HTML5.png);
+}
+
+div:last-of-type {
+    background-image: url(images/CSS3.png);
+}
+
+
+/* Додаємо опис */
+
+div:first-of-type::after {
+    content: "HyperText Markup Language";
+    position: absolute;
+    bottom: 30px;
+    left: 0;
+    right: 0;
+    text-align: center;
+}
+
+div:last-of-type::after {
+    content: "Cascading Style Sheets";
+    position: absolute;
+    bottom: 30px;
+    left: 0;
+    right: 0;
+    text-align: center;
+}
