@@ -1,0 +1,257 @@
+/* -------------------
+ * Variables
+ * ----------------- */
+
+:root {
+    --main-color: #14931F;
+    --spot-color: #DFDBF5;
+    --main-text-color: #000;
+    --spot-text-color: #646F75;
+    --text-size-one: 64px;
+    --text-size-two: 48px;
+    --text-size-three: 24px;
+    --text-size-four: 18px;
+    --text-size-five: 12px;
+}
+
+body {
+    background-color: #ffffff;
+    font-family: 'Corbel';
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+
+/* HEADER  */
+
+header {
+    height: 100px;
+    background-image: url(images/logo.png);
+    background-repeat: no-repeat;
+    background-position: left center;
+    margin-left: 110px;
+}
+
+
+/* MAIN  */
+
+
+/* Section HERO  */
+
+.hero {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 60px;
+    padding-bottom: 50px;
+}
+
+.hero_title h1 {
+    max-width: 380px;
+    text-align: center;
+    font-size: var(--text-size-one);
+    color: var(--main-color);
+    margin-top: 0;
+    margin-bottom: 45px;
+}
+
+.hero_text p {
+    max-width: 322px;
+    text-align: center;
+    font-size: var(--text-size-three);
+    color: var(--spot-text-color);
+    margin-top: 0;
+    margin-bottom: 50px;
+}
+
+.hero_button a button {
+    width: 150px;
+    height: 50px;
+    font-size: var(--text-size-three);
+    color: var(--spot-color);
+    background-color: var(--main-color);
+    border-radius: 25px;
+    border: none;
+    cursor: pointer;
+}
+
+
+/* Section SERVISE  */
+
+.services {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 55px 150px 100px 150px;
+}
+
+.services_title h2 {
+    color: var(--main-color);
+    font-size: var(--text-size-two);
+    margin-top: 0;
+    margin-bottom: 70px;
+}
+
+.services_list {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: stretch;
+    gap: 30px;
+    row-gap: 30px;
+}
+
+.item_list {
+    height: 90px;
+    background-color: var(--spot-color);
+    border-radius: 35px;
+    box-sizing: border-box;
+    flex-grow: 0;
+    flex-shrink: 0;
+    flex-basis: calc((100% - 60px) / 3);
+    max-width: calc((100% - 60px) / 3);
+    display: inline-block;
+    text-align: center;
+    text-decoration: none;
+    font-size: var(--text-size-three);
+    color: var(--spot-text-color);
+    cursor: pointer;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+/* Section PRICE  */
+
+.price {
+    background-color: var(--spot-color);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 90px 125px 130px 125px;
+}
+
+.price_title h2 {
+    color: var(--main-color);
+    font-size: var(--text-size-two);
+    margin-top: 0;
+    margin-bottom: 100px;
+}
+
+.price_article_wrapper {
+    max-width: 850px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 50px;
+}
+
+.price_article {
+    background-color: #ffffff;
+    border-radius: 35px;
+    box-sizing: border-box;
+    flex-grow: 0;
+    flex-shrink: 0;
+    flex-basis: calc((100% - 100px) / 3);
+    max-width: calc((100% - 100px) / 3);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    padding: 40px 15px 30px 15px;
+}
+
+.price_article:nth-child(2) {
+    background-color: var(--main-color);
+}
+
+.price_article:nth-child(2) .price_article_title h3 {
+    color: #ffffff;
+}
+
+.price_article:nth-child(2) ul li {
+    color: #ffffff;
+    background-image: url(images/icon2.svg);
+}
+
+.price_article:nth-child(2) .price_card {
+    color: #ffffff;
+}
+
+.price_article_title h3 {
+    font-size: var(--text-size-three);
+    color: var(--main-color);
+    margin: 0;
+    margin-bottom: 30px;
+    text-align: center;
+    padding: 0 15px;
+}
+
+.price_article_text ul li {
+    list-style: none;
+    font-size: var(--text-size-five);
+    line-height: 17px;
+    color: var(--spot-text-color);
+    background-image: url(images/icon1.svg);
+    background-repeat: no-repeat;
+    padding-left: 30px;
+    margin-bottom: 18px;
+}
+
+.price_article_text ul {
+    margin: 0;
+    padding: 0 35px;
+}
+
+.price_article_button {
+    height: 48px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.price_card {
+    font-size: 36px;
+    color: var(--spot-text-color);
+    line-height: 48px;
+}
+
+.order_button button {
+    width: 110px;
+    height: 40px;
+    border-radius: 20px;
+    border: 0.5px solid var(--spot-text-color);
+    font-size: var(--text-size-four);
+    background-color: #ffffff;
+    margin-top: 12px;
+    cursor: pointer;
+}
+
+
+/* HOVER  */
+
+.order_button button:hover {
+    background-color: var(--main-color);
+    color: #ffffff;
+}
+
+
+/* FOOTER  */
+
+footer .container {
+    display: flex;
+    height: 100px;
+    background-color: var(--main-color);
+    color: #ffffff;
+    justify-content: center;
+    align-items: center;
+    font-size: var(--text-size-five);
+}
