@@ -1,0 +1,19 @@
+/* <!-- Це 0-ва задача (додаткове завдання) 7-й теми --> */
+
+.container {
+    height: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(196, 196, 196);
+}
+
+.container img {
+    width: 200px;
+    /* width: 400px; */
+    /* width: auto; */
+    /* height: 200px; */
+    /* height: 300px; */
+    height: auto;
+    /* margin: auto; */
+}

@@ -1,0 +1,120 @@
+.container {
+    max-width: 1600px;
+    margin: 0 auto;
+}
+
+.table_wrapper {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 100px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.table_scrolling {
+    overflow-x: auto;
+}
+
+table {
+    border-collapse: collapse;
+    white-space: nowrap;
+}
+
+
+/* <!-- Таблиця один --> */
+
+.table_one {
+    font-weight: 800;
+    border: 2px solid red;
+    padding: 5px;
+    color: rgb(17, 0, 255);
+}
+
+.table_one caption {
+    font-size: 30px;
+    border: 2px solid red;
+    padding: 5px;
+    margin-bottom: 5px;
+}
+
+.table_one tr td {
+    border: 2px solid red;
+    padding: 20px;
+}
+
+
+/* <!-- Таблиця два --> */
+
+.table_two {
+    padding: 5px;
+    background-color: #fff;
+}
+
+.table_two caption {
+    font-size: 30px;
+    color: #060606;
+    font-weight: 800;
+    background-color: rgb(192, 178, 178);
+    padding: 5px;
+    margin-bottom: 5px;
+}
+
+.table_two tr td {
+    font-size: 20px;
+    padding: 5px 50px;
+    border-radius: 15px;
+    background-color: rgb(192, 178, 178);
+    color: #060606;
+    text-align: center;
+}
+
+.table_two tr th {
+    font-size: 20px;
+    padding: 5px 50px;
+    background-color: rgb(102, 87, 87);
+    color: #fff;
+}
+
+
+/* <!-- Таблиця три --> */
+
+.table_three {
+    padding: 5px;
+    background-color: #fff;
+}
+
+.table_three caption {
+    font-size: 30px;
+    color: #060606;
+    font-weight: 800;
+    background-color: rgb(192, 178, 178);
+    padding: 15px;
+    margin-bottom: 5px;
+}
+
+.table_three caption span {
+    background-color: #fff;
+    padding: 2px 20px;
+    margin-left: 20px;
+    border-radius: 20px;
+}
+
+.table_three tr td {
+    font-size: 30px;
+    padding: 5px 50px;
+    background-color: rgb(192, 178, 178);
+    color: #060606;
+    text-align: start;
+}
+
+.table_three tr:nth-child(odd) td {
+    background-color: #fff;
+}
+
+.table_three tr th {
+    font-size: 30px;
+    padding: 15px 50px;
+    background-color: rgb(102, 87, 87);
+    color: #fff;
+}
