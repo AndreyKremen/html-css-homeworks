@@ -1,0 +1,39 @@
+/* <!-- Це 3-тя задача 7-й теми --> */
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.container {
+    max-width: 1200px;
+    background-color: #000;
+    margin: 0 auto;
+}
+
+.nav_list {
+    display: flex;
+    justify-content: center;
+}
+
+.nav_list li {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+}
+
+.nav_item {
+    width: 15%;
+    /* text-align: center; */
+}
+
+.nav_item a {
+    display: inline-block;
+    text-decoration: none;
+    color: #fff;
+    padding: 30px 30px;
+}
+
+.nav_item:hover,
+.nav_item:focus-visible {
+    background-color: dimgrey;
+}

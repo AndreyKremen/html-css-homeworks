@@ -1,0 +1,42 @@
+/* <!-- Це 2-га задача 7-й теми --> */
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    box-sizing: border-box;
+}
+
+.news_wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    row-gap: 30px;
+    padding: 10px 20px;
+    border: 2px solid #696161;
+    margin: 15px;
+}
+
+.news {
+    box-sizing: border-box;
+    flex-grow: 0;
+    flex-shrink: 0;
+    flex-basis: calc((100% - 40px) / 3);
+    max-width: calc((100% - 40px) / 3);
+    padding: 25px 12px;
+    border: 1px solid rgb(212, 204, 204);
+    box-shadow: 4px 4px 12px rgba(212, 204, 204, 0.7);
+}
+
+.news h1 {
+    font-size: 1.8em;
+}
+
+.news a {
+    display: inline-block;
+}
+
+.font_italic {
+    font-style: italic;
+    font-size: 1.2em;
+}
