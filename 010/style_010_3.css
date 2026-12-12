@@ -67,7 +67,10 @@ header {
     margin-bottom: 50px;
 }
 
-.hero_button a button {
+.hero_button a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
     width: 150px;
     height: 50px;
     font-size: var(--text-size-three);
@@ -75,6 +78,7 @@ header {
     background-color: var(--main-color);
     border-radius: 25px;
     border: none;
+    text-decoration: none;
     cursor: pointer;
 }
 
@@ -224,7 +228,7 @@ header {
     line-height: 48px;
 }
 
-.order_button button {
+.order_button {
     width: 110px;
     height: 40px;
     border-radius: 20px;
@@ -238,7 +242,7 @@ header {
 
 /* HOVER  */
 
-.order_button button:hover {
+.order_button:hover {
     background-color: var(--main-color);
     color: #ffffff;
 }
