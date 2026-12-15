@@ -1,0 +1,183 @@
+.container {
+    max-width: 1600px;
+    margin: 0 auto;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+/* HEADER  */
+
+header .container {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    background-color: gray;
+    color: #ffffff;
+    padding: 10px;
+}
+
+header .container div {
+    padding: 10px;
+    border: 2px solid #fff;
+    cursor: pointer;
+}
+
+header nav {
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    border: 2px solid #fff;
+    gap: 20px;
+}
+
+header nav ul {
+    display: flex;
+    gap: 20px;
+    padding: 10px;
+    border: 2px solid #fff;
+    margin: 0;
+}
+
+header nav ul li {
+    list-style: none;
+    padding: 10px;
+    border: 2px solid #fff;
+    cursor: pointer;
+}
+
+
+/* MAIN  */
+
+main .container {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: stretch;
+    background-color: rgb(95, 156, 196);
+    color: #190ebd;
+    padding: 10px;
+    background-image: url(images/main.jpg);
+    background-position: center center;
+    background-repeat: no-repeat;
+    gap: 10px;
+}
+
+main .container aside {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid #190ebd;
+}
+
+main .container div {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+    padding: 10px;
+    border: 2px solid #190ebd;
+}
+
+section {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 10px;
+    border: 2px solid #190ebd;
+}
+
+section:last-of-type {
+    display: flex;
+    flex-direction: row;
+}
+
+section article {
+    text-align: center;
+    padding: 10px;
+    border: 2px solid #190ebd;
+}
+
+table {
+    padding: 10px;
+    border: 2px solid #190ebd;
+}
+
+td {
+    text-align: center;
+    border: 2px solid #190ebd;
+}
+
+
+/* FOOTER  */
+
+footer .container {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    background-color: rgb(10, 10, 10);
+    color: #ffffff;
+    padding: 10px;
+}
+
+footer .container div {
+    padding: 10px;
+    border: 2px solid #fff;
+    cursor: pointer;
+}
+
+footer nav {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    padding: 10px;
+    border: 2px solid #fff;
+    gap: 20px;
+}
+
+footer nav ul {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 10px;
+    border: 2px solid #fff;
+    margin: 0;
+}
+
+footer nav:last-of-type ul {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    padding: 10px;
+    border: 2px solid #fff;
+    margin: 0;
+}
+
+footer nav ul li {
+    list-style: none;
+    padding: 10px;
+    border: 2px solid #fff;
+    cursor: pointer;
+}
+
+footer nav:last-of-type ul li {
+    background-color: #fff;
+    background-repeat: no-repeat;
+    background-position: center center;
+}
+
+footer nav:last-of-type ul li:first-of-type {
+    background-image: url(images/1.png);
+}
+
+footer nav:last-of-type ul li:nth-child(2) {
+    background-image: url(images/2.png);
+}
+
+footer nav:last-of-type ul li:nth-child(3) {
+    background-image: url(images/3.png);
+}
+
+footer nav:last-of-type ul li:nth-child(4) {
+    background-image: url(images/4.png);
+}
