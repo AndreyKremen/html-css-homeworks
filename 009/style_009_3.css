@@ -59,16 +59,7 @@
 }
 
 .column_text {
-    position: relative;
     margin-top: 20px;
-}
-
-
-/* Додамо текст */
-
-.column_text::after {
-    position: absolute;
-    content: "Lorem ipsum dolor sit amet adipisicing elit. Iure omnis maiores natus tenetur repudiandae officia perspiciatis, dolores nihil, provident ab, hic sapiente alias magnam laborum similique? Tenetur harum porro at! Lorem ipsum dolor sit amet consectetur adipisicing elit. Iure omnis maiores natus tenetur repudiandae officia perspiciatis, dolores nihil, provident ab, hic sapiente alias magnam laborum similique? Tenetur harum porro at!";
     text-align: justify;
 }
 
