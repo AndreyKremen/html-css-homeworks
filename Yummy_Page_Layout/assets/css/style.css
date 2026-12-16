@@ -1,0 +1,298 @@
+/* -------------------
+ * Variables
+ * ----------------- */
+
+ :root {
+    --main-color: #774E2E;
+    --second-сolor: #F37F34;
+    --third-color: #673B19;
+    --main-text-size: 16px;
+    --main-text-weight: 500;
+    --h1-text-size: 110px;
+    --h1-text-weight: 800;
+    --h2-text-size: 72px;
+    --h2-text-weight: 700;
+    --h3-text-size: 24px;
+    --h3-text-weight: 600;
+}
+
+body {
+    font-family: "Montserrat", sans-serif;
+    color: var(--main-color);
+    font-size: var(--main-text-size);
+    font-weight: var(--main-text-weight);
+    line-height: 150%;
+    letter-spacing: 0.01em;
+}
+
+.container {
+    max-width: 1920px;
+    margin: 0 auto;
+}
+
+
+/* -------------------
+ * Header
+ * ----------------- */
+
+.header_fixed {
+    position: fixed;
+    max-width: 1920px;
+    top: 0;
+    left: 0;
+    right: 0;
+    margin: 0 auto;
+}
+
+.wrapper_header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 30px 19.53%;
+}
+
+.logo {
+    width: 79px;
+    height: 79px;
+    background-image: url(/Yummy_Page_Layout/assets/images/logo_yummy.png);
+    background-repeat: no-repeat;
+    display: inline-block;
+}
+
+.burger_menu {
+    display: none;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.burger_menu div {
+    width: 30px;
+    height: 3px;
+    background-color: var(--main-color);
+}
+
+.header_nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    list-style: none;
+    padding: 0;
+}
+
+.header_nav li a {
+    text-decoration: none;
+    color: inherit;
+    background-color: rgb(255, 255, 255);
+    padding: 5px 10px;
+    border-radius: 15px;
+}
+
+
+/* Зміна стилю при наведені */
+
+.header_nav li a:hover {
+    font-weight: 900;
+    border: 1px solid var(--main-color);
+}
+
+
+/* -------------------
+ * Main
+ * ----------------- */
+
+main .container {
+    display: flex;
+    flex-direction: column;
+}
+
+
+/* Section Yummi Pug  */
+
+section h1 {
+    font-size: clamp(36px, 6vw, var(--h1-text-size));
+    font-weight: var(--h1-text-weight);
+    letter-spacing: 0.05em;
+    line-height: 100%;
+    text-transform: uppercase;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+.yummy_pug {
+    display: flex;
+    gap: 20px;
+    margin: 210px 19.53% 153px 19.53%;
+}
+
+.yummy_pug_wrapper {
+    flex: 1;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 26px;
+}
+
+.yummy_pug_title h1:first-child {
+    color: var(--second-сolor);
+}
+
+.yummy_pug_text {
+    margin-top: 19px;
+}
+
+.yummy_pug_button {
+    background-color: var(--main-color);
+    color: #ffffff;
+    font-size: 20px;
+    padding: 22px 12.87%;
+    text-decoration: none;
+    text-align: center;
+}
+
+.yummy_pug_button:hover {
+    background-image: url(/Yummy_Page_Layout/assets/images/рошен.jpg);
+    color: var(--third-color);
+    border: 1px solid var(--third-color);
+    font-weight: 900;
+}
+
+.yummy_pug_image {
+    flex: 1;
+    width: 100%;
+}
+
+.yummy_pug_image img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+
+/* Section My favorite sweets  */
+
+#my_favorite_sweets {
+    padding: 150px 19.53%;
+    background-color: rgb(255, 249, 234);
+}
+
+section h2 {
+    font-size: clamp(28px, 4vw, var(--h2-text-size));
+    font-weight: var(--h2-text-weight);
+    letter-spacing: 0.01em;
+    line-height: 110%;
+    text-transform: uppercase;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+.my_favorite_sweets_title {
+    margin-top: 150px;
+    text-align: center;
+}
+
+.my_favorite_sweets_title h2 span {
+    color: var(--second-сolor);
+}
+
+.my_favorite_sweets_product_wrapper {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.my_favorite_sweets_product {
+    flex: 1;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 60px;
+}
+
+.product_image {
+    width: 100%;
+    margin-bottom: 21px;
+}
+
+.product_image img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+section h3 {
+    font-size: var(--h3-text-size);
+    font-weight: var(--h3-text-weight);
+    line-height: 130%;
+    letter-spacing: 0.01em;
+    margin-top: 0;
+    margin-bottom: 4px;
+}
+
+.product_text {
+    text-align: center;
+    padding: 0 20px;
+}
+
+
+/* Section Advice from yummy.  */
+
+#advice_from_yummy {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin: 148px 19.53% 150px 19.53%;
+}
+
+.advice_from_yummy_wrapper {
+    flex: 1;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 84px;
+}
+
+.advice_from_yummy_top_title {
+    margin-bottom: 30px;
+}
+
+.advice_from_yummy_top_title h2 span {
+    color: var(--second-сolor);
+}
+
+.advice_from_yummy_img {
+    flex: 1;
+    width: 100%;
+}
+
+.advice_from_yummy_img img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+
+/* -------------------
+ * Footer
+ * ----------------- */
+
+.footer_wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--main-color);
+    padding: 40px 19.53%;
+}
+
+.footer_text {
+    color: #ffffff;
+    font-size: clamp(20px, 2.5vw, 36px);
+    line-height: 130%;
+    letter-spacing: 0.01em;
+    text-align: center;
+}

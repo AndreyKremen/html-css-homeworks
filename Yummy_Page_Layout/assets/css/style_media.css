@@ -1,0 +1,60 @@
+    @media screen and (max-width: 1200px) {
+        /* Header  */
+        /* Burger menu  */
+        .header_nav {
+            display: none;
+        }
+        .header {
+            position: relative;
+        }
+        .header_nav.active {
+            position: absolute;
+            top: 80px;
+            right: 18%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: space-evenly;
+            gap: 10px;
+            background-color: #ffffff;
+            padding: 10px;
+            border-radius: 10px;
+            border: 1px solid var(--main-color);
+            /* width: 100%; */
+            z-index: 3;
+        }
+        .burger_menu {
+            display: flex;
+            position: absolute;
+            left: 80%;
+        }
+        .burger_1.active {
+            transform: translate(0, 11px) rotate(45deg);
+        }
+        .burger_2.active {
+            display: none;
+        }
+        .burger_3.active {
+            transform: rotate(-45deg);
+        }
+        /* Main  */
+        .yummy_pug {
+            flex-direction: column-reverse;
+            margin: 210px 19.53% 70px 19.53%;
+        }
+        #my_favorite_sweets {
+            padding: 80px 19.53%;
+        }
+        .my_favorite_sweets_product_wrapper {
+            flex-direction: column;
+        }
+        #advice_from_yummy {
+            flex-direction: column-reverse;
+            margin: 70px 19.53% 75px 19.53%;
+        }
+        /* Footer  */
+        .footer_wrapper {
+            flex-direction: column;
+            gap: 30px;
+        }
+    }
