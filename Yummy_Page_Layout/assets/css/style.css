@@ -54,7 +54,7 @@ body {
 .logo {
     width: 79px;
     height: 79px;
-    background-image: url(/Yummy_Page_Layout/assets/images/logo_yummy.png);
+    background-image: url(/assets/images/logo_yummy.png);
     background-repeat: no-repeat;
     display: inline-block;
 }
@@ -75,7 +75,7 @@ body {
     display: flex;
     justify-content: center;
     align-items: center;
-    gap: 25px;
+    gap: 15px;
     list-style: none;
     padding: 0;
 }
@@ -84,16 +84,24 @@ body {
     text-decoration: none;
     color: inherit;
     background-color: rgb(255, 255, 255);
-    padding: 5px 10px;
-    border-radius: 15px;
+    border: 1px solid transparent;
+    border-radius: 18px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 190px;
 }
 
 
 /* Зміна стилю при наведені */
 
 .header_nav li a:hover {
+    background-color: var(--main-color);
+    color: #ffffff;
     font-weight: 900;
-    border: 1px solid var(--main-color);
+    text-decoration: underline;
+    /* border-color: var(--main-color); */
 }
 
 
@@ -135,28 +143,42 @@ section h1 {
     gap: 26px;
 }
 
-.yummy_pug_title h1:first-child {
+.yummy_pug_title h1 span {
     color: var(--second-сolor);
 }
 
 .yummy_pug_text {
-    margin-top: 19px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    margin-top: 40px;
+    margin-bottom: 26px;
+}
+
+.yummy_pug_text p {
+    margin: 0;
 }
 
 .yummy_pug_button {
     background-color: var(--main-color);
     color: #ffffff;
     font-size: 20px;
-    padding: 22px 12.87%;
+    width: clamp(200px, 17vw, 332px);
+    height: 71px;
     text-decoration: none;
+    border: 1px solid transparent;
+    display: flex;
+    justify-content: center;
+    align-items: center;
     text-align: center;
 }
 
 .yummy_pug_button:hover {
-    background-image: url(/Yummy_Page_Layout/assets/images/рошен.jpg);
+    background-image: url(/assets/images/рошен.jpg);
     color: var(--third-color);
-    border: 1px solid var(--third-color);
+    border-color: var(--third-color);
     font-weight: 900;
+    text-decoration: underline;
 }
 
 .yummy_pug_image {

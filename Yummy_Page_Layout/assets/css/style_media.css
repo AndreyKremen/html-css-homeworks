@@ -40,17 +40,17 @@
         /* Main  */
         .yummy_pug {
             flex-direction: column-reverse;
-            margin: 210px 19.53% 70px 19.53%;
+            margin: 210px 10% 70px 10%;
         }
         #my_favorite_sweets {
-            padding: 80px 19.53%;
+            padding: 80px 10%;
         }
         .my_favorite_sweets_product_wrapper {
             flex-direction: column;
         }
         #advice_from_yummy {
             flex-direction: column-reverse;
-            margin: 70px 19.53% 75px 19.53%;
+            margin: 70px 10% 75px 10%;
         }
         /* Footer  */
         .footer_wrapper {
