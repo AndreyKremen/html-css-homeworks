@@ -171,7 +171,7 @@ body {
 /* Burger menu END */
 
 .img_style {
-    background-image: url("/assets/images/Logo_name.png");
+    background-image: url("../images/Logo_name.png");
     background-repeat: no-repeat;
     background-position: center;
     width: 107px;
@@ -513,15 +513,15 @@ header a {
 }
 
 .social_network:nth-child(1) {
-    background-image: url("/assets/images/instagram.png");
+    background-image: url("../images/instagram.png");
 }
 
 .social_network:nth-child(2) {
-    background-image: url("/assets/images/facebook.png");
+    background-image: url("../images/facebook.png");
 }
 
 .social_network:nth-child(3) {
-    background-image: url("/assets/images/email.png");
+    background-image: url("../images/email.png");
 }
 
 .social_network:hover {
