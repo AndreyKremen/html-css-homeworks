@@ -1,0 +1,144 @@
+@media screen and (max-width: 1450px) {
+    /* Header  */
+    .header_wrapper {
+        margin: 33px 5% 14px 5%;
+    }
+    /* Burger menu  */
+    .header_nav {
+        display: none;
+    }
+    .phone {
+        display: none;
+    }
+    .header {
+        position: relative;
+    }
+    .header_nav.active {
+        position: absolute;
+        top: 140px;
+        right: 18%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-evenly;
+        gap: 10px;
+        z-index: 3;
+    }
+    .phone.active {
+        position: absolute;
+        display: block;
+        top: 100px;
+        right: 18%;
+        top: b;
+    }
+    .burger_menu {
+        display: flex;
+        position: absolute;
+        left: 60%;
+    }
+    .burger_1.active {
+        transform: translate(0, 11px) rotate(45deg);
+    }
+    .burger_2.active {
+        display: none;
+    }
+    .burger_3.active {
+        transform: rotate(-45deg);
+    }
+    /*  CONTACTS  */
+    .contacts {
+        margin: 0 5% 30px 5%;
+    }
+    .contacts .text_bold {
+        text-align: center;
+    }
+    .contacts_wrapper {
+        flex-direction: column;
+        gap: 30px;
+    }
+    .contacts_img {
+        height: auto;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        /* flex-direction: column; */
+        gap: 20px;
+    }
+    .img_left {
+        position: relative;
+        max-width: 100%;
+        height: auto;
+        top: 0;
+        transform: none;
+    }
+    .img_right {
+        position: relative;
+        max-width: 100%;
+        height: auto;
+    }
+    .contacts_form {
+        width: 100%;
+        padding: 0;
+    }
+    /* -------------------
+* FOOTER
+* ----------------- */
+    .footer_wrapper {
+        flex-direction: column;
+        padding: 20px 5%;
+        gap: 20px;
+    }
+    footer .phone {
+        display: block;
+    }
+}
+
+@media screen and (max-width: 1024px) {
+    /* Main  */
+    h2 {
+        text-align: center;
+    }
+    .main_card {
+        flex-direction: column-reverse;
+        margin: 120px 5% 30px 5%;
+    }
+    .main_card_name {
+        margin-top: 30px;
+        font-size: clamp(24px, 5vw, 72px);
+    }
+    /* ABOUT ME  */
+    .about_me {
+        margin: 0 5% 30px 5%;
+    }
+    .about_me_wrapper {
+        flex-direction: column;
+        gap: 30px;
+    }
+    .about_me_left,
+    .about_me_right {
+        padding: 5px;
+    }
+    /*  PRICES  */
+    .prices {
+        margin: 0 5% 30px 5%;
+    }
+    .prices_wrapper {
+        flex-direction: column;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    /*  PORTFOLIO  */
+    .portfolio {
+        margin: 0 5% 30px 5%;
+    }
+    .portfolio_wrapper {
+        flex-direction: column;
+    }
+}
+
+@media screen and (max-width: 425px) {
+    .contacts_img {
+        flex-direction: column;
+    }
+}
