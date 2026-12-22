@@ -54,7 +54,7 @@ body {
 .logo {
     width: 79px;
     height: 79px;
-    background-image: url(/assets/images/logo_yummy.png);
+    background-image: url("../images/logo_yummy.png");
     background-repeat: no-repeat;
     display: inline-block;
 }
@@ -174,7 +174,7 @@ section h1 {
 }
 
 .yummy_pug_button:hover {
-    background-image: url(/assets/images/рошен.jpg);
+    background-image: url("../images/рошен.jpg");
     color: var(--third-color);
     border-color: var(--third-color);
     font-weight: 900;

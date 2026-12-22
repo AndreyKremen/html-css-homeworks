@@ -37,6 +37,9 @@
         .burger_3.active {
             transform: rotate(-45deg);
         }
+    }
+    
+    @media screen and (max-width: 768px) {
         /* Main  */
         .yummy_pug {
             flex-direction: column-reverse;
